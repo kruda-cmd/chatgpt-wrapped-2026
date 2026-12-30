@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>ChatGPT Wrapped 2026</title>
+<meta name="claude:search" content="Анімований лендінг ChatGPT Wrapped 2026, Катерина Edition: жанри, фрази, ери, нагороди року і прогноз на 2027. Сторінку гортають, вручають нагороди кнопкою і запускають діалог ще раз. Стиль Core: Unbounded, кремовий, чорний, синій, жовтий, бузковий, скляні кнопки Liquid Glass. Year in review, recap.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300..700&display=swap">
+<link rel="stylesheet" href="liquid-glass.css">
+<style>
+:root{--cream:#FFFFF5;--ink:#000;--muted:#55554F;--blue:#0033CC;--yellow:#FCF300;--lilac:#D4A3E2;--cb:#E8ECFA;--beige:#F1EEE3;--dark:#141419;--pad:max(5vw,18px);--spring:cubic-bezier(.2,1.5,.4,1)}
+@layer base{*{box-sizing:border-box;min-width:0}}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:400 16px/1.55 Unbounded,"Arial Black",sans-serif;overflow-x:clip}
+section,footer{position:relative;padding:clamp(72px,10vw,136px) var(--pad)}
+.in{max-width:1240px;margin:0 auto;position:relative}
+h1,h2,h3{font-weight:700;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,60px)}
+h3{font-size:clamp(18px,2vw,24px);line-height:1.2}
+.lead{margin-top:16px;color:var(--muted);max-width:60ch}
+.black{background:#000;color:var(--cream)}.black .lead{color:#C9C9BF}
+.blue{background:var(--blue);color:var(--cream)}
+mark{color:#000;background:linear-gradient(var(--yellow),var(--yellow)) 0 0/100% 100% no-repeat;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.js mark{background-size:0 100%;transition:background-size .8s .25s cubic-bezier(.7,0,.2,1)}
+.js .on mark,.js mark.on{background-size:100% 100%}
+.black mark,.blue mark{color:var(--cream)}.js .black .on mark,.js .blue .on mark,.js .blue mark.on{color:#000;transition:background-size .8s .25s cubic-bezier(.7,0,.2,1),color .3s .5s}
+[data-glass]{display:inline-flex;min-height:48px;font-size:15px;font-weight:700}
+.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+
+/* nav */
+nav{position:fixed;z-index:20;inset:0 0 auto;padding:14px var(--pad);display:flex;justify-content:flex-end;gap:10px;pointer-events:none}
+nav>*{pointer-events:auto}
+@media(max-width:800px){nav .w{display:none}}
+
+/* hero */
+#top{min-height:100svh;padding-top:100px;padding-bottom:60px;display:flex;align-items:center;overflow:clip}
+#top .in{width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+h1{font-size:clamp(38px,6.6vw,88px);line-height:1.02;letter-spacing:-.02em}
+h1 span{display:block;overflow:clip;overflow-clip-margin:.12em}
+h1 i{display:block;font-style:normal;animation:rise 1s cubic-bezier(.2,.9,.2,1) both}
+h1 span:nth-child(2) i{animation-delay:.1s}h1 span:nth-child(3) i{animation-delay:.2s}
+@keyframes rise{from{transform:translateY(105%) rotate(4deg)}}
+.pill{display:inline-block;background:var(--lilac);color:#000;border-radius:99px;padding:9px 20px;font-weight:700;font-size:14px}
+#top .pill{margin-top:22px;animation:pop .8s .5s var(--spring) both}
+@keyframes pop{from{transform:scale(0)}}
+#top p{margin-top:22px}#top b{font-size:clamp(16px,1.6vw,21px)}
+.art{width:100%;height:auto;max-height:76svh;overflow:visible}
+.art>g{transition:transform .5s cubic-bezier(.2,.8,.2,1);transform:translate(calc(var(--mx,0)*var(--k)*1px),calc(var(--my,0)*var(--k)*1px))}
+.art .b{animation:drop 1.1s var(--d,0s) cubic-bezier(.2,1.25,.4,1) both}
+@keyframes drop{from{transform:translateY(-760px) rotate(-14deg)}}
+.art .slide{animation:slide 1s .7s cubic-bezier(.2,1.3,.4,1) both}@keyframes slide{from{transform:translateX(-900px)}}
+.box{transform-box:fill-box;transform-origin:center}
+.spin{animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.bob{animation:bob 4s var(--d,0s) ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-16px)}}
+
+/* ticker */
+.tick{background:var(--yellow);overflow:clip;white-space:nowrap;padding:18px 0;font-weight:700;font-size:clamp(18px,2.4vw,30px);transform:rotate(-1.5deg) scale(1.03);position:relative;z-index:2}
+.tick div{display:inline-block;animation:tick 26s linear infinite}@keyframes tick{to{transform:translateX(-50%)}}
+.tick span::after{content:"";display:inline-block;width:.6em;height:.6em;background:var(--blue);border-radius:50%;margin:0 .8em}
+
+/* genres: cards that stack */
+.stack{margin-top:48px;display:grid;gap:20px}
+.stack article{position:sticky;top:calc(92px + var(--i)*14px);min-height:min(300px,50svh);border-radius:24px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:center;overflow:clip}
+.stack h3{font-size:clamp(21px,3.7vw,46px);line-height:1.1}.stack p{margin-top:14px;font-size:clamp(15px,1.5vw,19px);max-width:44ch}
+.num{width:clamp(56px,11vw,140px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:clamp(20px,4vw,50px)}
+.js .num{transform:scale(.3) rotate(-120deg);transition:transform 1s var(--spring)}.js .on .num{transform:none}
+
+/* quotes as a chat */
+.chat{margin-top:48px;display:grid;gap:14px;max-width:980px;margin-inline:auto}
+.chat p{width:fit-content;max-width:88%;border-radius:28px;padding:16px 26px}
+.me{justify-self:end;background:var(--lilac);color:#000;font-weight:700;font-size:clamp(20px,3.4vw,40px);line-height:1.2;border-bottom-right-radius:6px!important;transform-origin:100% 100%}
+.bot{background:#000;color:var(--cream);margin-bottom:22px;font-size:clamp(15px,1.4vw,18px);border-bottom-left-radius:6px!important;transform-origin:0 100%}
+.chat p.play{animation:bubble .7s var(--spring) both}@keyframes bubble{from{transform:scale(.2)}}
+
+/* eras */
+.eras{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.eras article{background:var(--dark);border-radius:20px;overflow:clip;transition:background .4s}
+.eras svg{display:block;width:100%;height:auto;background:#1d1d25}
+.eras div{padding:24px 26px 30px}.eras p{margin-top:8px;color:#C9C9BF}
+.wave{transform-box:fill-box;transform-origin:50% 100%;animation:wave 1.1s var(--d) ease-in-out infinite alternate}@keyframes wave{from{transform:scaleY(.25)}}
+.turn{animation:spin 9s linear infinite}.back{animation-direction:reverse;animation-duration:6s}
+.snow{animation:fall 6s var(--d) linear infinite}@keyframes fall{from{transform:translateY(-60px) rotate(0)}to{transform:translateY(300px) rotate(200deg)}}
+.sw{transform-box:fill-box;transform-origin:50% 100%;animation:fan 3.4s ease-in-out infinite alternate}@keyframes fan{from{transform:rotate(0)}to{transform:rotate(var(--r))}}
+
+/* relations */
+#duo{padding:0}#duo .head{padding:clamp(72px,10vw,136px) var(--pad) 44px}
+.status{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:18px}
+.status::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--blue);animation:pulse 1.6s infinite}@keyframes pulse{50%{transform:scale(1.7)}}
+.cols{display:grid;grid-template-columns:1fr 1fr;overflow:clip}
+.cols>div{padding:clamp(32px,5vw,72px) var(--pad)}
+.cols h3{font-size:clamp(22px,3.1vw,42px)}.cols li{margin-top:16px;padding-left:26px;position:relative;font-size:clamp(15px,1.4vw,18px)}
+.cols li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:currentColor;transform:rotate(45deg)}
+.js .cols>div{transition:transform 1.1s cubic-bezier(.2,.9,.2,1)}.js .cols>:first-child{transform:translateX(-45%)}.js .cols>:last-child{transform:translateX(45%)}.js .cols.on>div{transform:none}
+
+/* awards */
+.aw{margin-top:40px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.aw article{grid-column:span 2;background:var(--cb);border-radius:20px;padding:26px;transition:background .5s calc(var(--i)*.12s),transform .7s calc(var(--i)*.12s) var(--spring)}
+.aw article:nth-child(n+4){grid-column:span 3;background:var(--beige)}
+.aw p{margin-top:10px;color:var(--muted)}
+.aw svg{width:72px;height:88px;margin-bottom:18px;overflow:visible}
+.aw .disc,.aw .rib{transition:fill .4s calc(var(--i)*.12s),transform .9s calc(var(--i)*.12s) var(--spring);transform-box:fill-box;transform-origin:center}
+.aw .disc{fill:#fff}.aw .rib{fill:#c3cbe8}.won .disc{fill:var(--yellow);transform:rotate(1turn) scale(1.12)}.won .rib{fill:var(--blue)}
+#conf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+
+/* noticed */
+.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px;margin-top:0}
+.note p{font-size:clamp(16px,1.6vw,20px)}.note p+p{margin-top:22px}
+.power{font-weight:700;font-size:clamp(25px,4.3vw,56px);line-height:1.22;text-wrap:balance}
+.side{margin-top:40px;font-size:clamp(16px,1.6vw,20px);max-width:52ch}
+
+/* forecast */
+#next{overflow:clip}
+.magic{font-weight:700;color:var(--yellow);font-size:clamp(33px,8.4vw,124px);line-height:1.05;margin-top:36px;letter-spacing:-.02em}
+.js .magic span{display:block;transition:transform 1.2s cubic-bezier(.2,.9,.2,1)}.js .magic span:first-child{transform:translateX(-30%)}.js .magic span:last-child{transform:translateX(30%)}.js .magic.on span{transform:none}
+.magic span{display:block}
+#next ul{margin-top:44px}#next li{border-top:1px solid #3a3a40;padding:18px 0;font-size:clamp(16px,2vw,24px);transition:padding .4s,color .3s}
+@media(hover:hover){#next li:hover{padding-left:24px;color:var(--lilac)}}
+
+/* the one small thing that grows */
+#one{height:260vh;padding:0;background:var(--blue)}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:clip;display:grid;place-items:center;text-align:center;padding:0 var(--pad)}
+.pin .sq{position:absolute;left:50%;top:80%;width:26px;height:26px;margin:-13px;background:var(--yellow);transform:rotate(calc(var(--p,0)*180deg)) scale(calc(1 + var(--s,0)))}
+.pin .t{position:relative;color:var(--cream)}.pin .t h2{font-size:clamp(27px,5.6vw,76px)}
+.pin .u{position:absolute;inset:0;display:grid;place-items:center;padding:0 var(--pad);font-weight:700;font-size:clamp(28px,6vw,84px);line-height:1.1;color:#000;clip-path:circle(calc(var(--q,0)*110%) at 50% 80%);background:var(--yellow)}
+.small{font-size:15px;font-weight:700;color:var(--yellow);margin-bottom:20px}
+
+footer h2{color:var(--yellow);font-size:clamp(34px,6.6vw,88px)}
+.sig{display:flex;align-items:center;gap:14px;margin-top:24px;font-size:20px}.sig svg{width:38px;height:38px}
+.ps{background:var(--cream);color:#000;border-radius:20px;padding:26px;margin-top:48px}.ps b{color:var(--blue)}
+.end{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:40px;font-size:14px;color:#C9C9BF}
+
+/* generic arrival: moves, never hides */
+.js .up{transform:translateY(56px) rotate(var(--t,1.2deg));transition:transform .9s calc(var(--i,0)*.07s) cubic-bezier(.2,1.2,.4,1)}.js .up.on{transform:none}.js h2.up:not(.on){transform:translateY(20px) rotate(.8deg)}
+@media(max-width:760px){#top .in{grid-template-columns:minmax(0,1fr)}#top{padding-top:84px}.art{max-height:42svh}.eras,.cols,.note{grid-template-columns:minmax(0,1fr)}.aw article,.aw article:nth-child(n+4){grid-column:1/-1}.stack article{grid-template-columns:minmax(0,1fr);align-content:center}.pin .sq{top:80%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}#one{height:auto}.pin{position:relative;height:auto;min-height:80vh}.pin .sq{display:none}.pin .u{position:static;clip-path:none;padding:32px;margin-top:-10vh}}
+</style>
+</head>
+<body>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('js')</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="flake" viewBox="-66 -66 132 132" overflow="visible"><g stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none"><path id="arm" d="M0 0V-58M0 -36L-15 -51M0 -36L15 -51"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/></g></symbol></svg>
+
+<nav aria-label="Розділи">
+  <span class="w" data-glass data-size="md" data-href="#genres" data-label="Жанри"></span>
+  <span class="w" data-glass data-size="md" data-href="#quotes" data-label="Фрази"></span>
+  <span class="w" data-glass data-size="md" data-href="#eras" data-label="Ери"></span>
+  <span data-glass data-size="md" data-href="#awards" data-label="Нагороди"></span>
+  <span data-glass data-size="md" data-material="tinted" data-class="bg-[#FCF300] text-black" data-href="#next" data-label="2027"></span>
+</nav>
+
+<main>
+<section id="top"><div class="in">
+  <div>
+    <h1><span><i>ChatGPT</i></span><span><i>Wrapped</i></span><span><i>2026</i></span></h1>
+    <div class="pill">Катерина Edition</div>
+    <p><b>365 днів. Тисячі ідей.<br>Жодного шансу зробити просто.</b></p>
+    <div class="go"><span data-glass data-size="xl" data-material="tinted" data-class="bg-[#0033CC] text-[#FFFFF5]" data-icon="down" data-href="#genres" data-label="Гортати рік"></span></div>
+  </div>
+  <svg class="art" viewBox="0 0 560 640" role="img" aria-label="Композиція з карток Core і сніжинки">
+    <g style="--k:-10"><rect class="b" style="--d:.1s" x="300" y="0" width="260" height="640" rx="24" fill="#0033CC"/></g>
+    <g style="--k:14"><rect class="b" style="--d:.3s" x="70" y="40" width="250" height="280" rx="24"/></g>
+    <g style="--k:22"><rect class="b" style="--d:.45s" x="70" y="340" width="250" height="250" rx="24" fill="#E8ECFA"/></g>
+    <g style="--k:34"><rect class="slide" x="0" y="292" width="390" height="74" fill="#FCF300"/></g>
+    <g style="--k:-26" color="#FFFFF5"><g class="spin box"><use href="#flake" x="335" y="190" width="200" height="200"/></g></g>
+    <g style="--k:28" fill="#D4A3E2"><circle class="bob" cx="130" cy="104" r="28"/><rect class="bob" style="--d:-1s" x="350" y="470" width="176" height="46" rx="23"/><rect class="bob" style="--d:-2s" x="350" y="532" width="120" height="46" rx="23"/></g>
+    <g style="--k:40"><g fill="#0033CC"><circle class="bob" style="--d:-3s" cx="124" cy="534" r="22"/><circle class="bob" style="--d:-2.4s" cx="184" cy="534" r="22"/></g><g fill="#FFFFF5"><circle class="bob" style="--d:-.6s" cx="360" cy="70" r="18"/><circle class="bob" style="--d:-1.2s" cx="412" cy="70" r="18"/><circle class="bob" style="--d:-1.8s" cx="464" cy="70" r="18"/></g></g>
+  </svg>
+</div></section>
+
+<div class="tick" role="img" aria-label="Тексти, автоматизації, Weekly, подарунки, Kahoot, Claude і нескінченні ітерації"><div id="tick" aria-hidden="true"></div></div>
+
+<section id="genres"><div class="in">
+  <h2 class="up">Твої головні <mark>жанри</mark> року</h2>
+  <p class="lead">Неофіційний рейтинг тем, до яких ми поверталися найчастіше.</p>
+  <div class="stack" id="g"></div>
+</div></section>
+
+<section id="quotes" class="blue"><div class="in">
+  <h2 class="up">Твої <mark>фрази</mark> року</h2>
+  <p class="lead" style="color:inherit">Фрази, які вже можна друкувати на мерчі.</p>
+  <div class="chat" id="q"></div>
+  <div class="go" style="justify-content:center"><span id="replay" data-glass data-icon="replay" data-label="Програти ще раз"></span></div>
+</div></section>
+
+<section id="eras" class="black"><div class="in">
+  <h2 class="up">Твої найбільші проєктні <mark>ери</mark></h2>
+  <p class="lead">Чотири великі сюжетні лінії твого 2026-го.</p>
+  <div class="eras">
+    <article class="up"><svg viewBox="0 0 480 220" aria-hidden="true" id="weekly"></svg><div><h3>Weekly Empire</h3><p>Перетворити командний дзвінок на подію, яку чекають.</p></div></article>
+    <article class="up" style="--i:1;--t:-1.2deg"><svg viewBox="0 0 480 220" aria-hidden="true"><g fill="none" stroke-width="34"><g class="turn box"><circle cx="180" cy="116" r="62" stroke="#FCF300" stroke-dasharray="32.5 16.2"/><circle cx="180" cy="116" r="48" stroke="#FCF300" stroke-width="22"/></g><g class="turn back box"><circle cx="312" cy="92" r="44" stroke="#D4A3E2" stroke-dasharray="23 11.55" stroke-width="28"/><circle cx="312" cy="92" r="32" stroke="#D4A3E2" stroke-width="18"/></g></g></svg><div><h3>Automation Era</h3><p>Якщо це можна автоматизувати — навіщо робити руками?</p></div></article>
+    <article class="up"><svg viewBox="0 0 480 220" aria-hidden="true"><g id="snow" color="#FFFFF5"></g><path d="M0 190Q120 150 240 186T480 176V220H0Z" fill="#FFFFF5"/><g><rect x="190" y="104" width="100" height="84" rx="8" fill="#0033CC"/><rect x="182" y="92" width="116" height="28" rx="6" fill="#0033CC"/><rect x="230" y="92" width="20" height="96" fill="#FCF300"/><path d="M240 92C200 92 200 54 222 60S240 92 240 92 236 66 258 60 280 92 240 92Z" fill="none" stroke="#FCF300" stroke-width="10"/></g></svg><div><h3>Christmas Department</h3><p>Санта Клаус має план, бюджет і дедлайн.</p></div></article>
+    <article class="up" style="--i:1;--t:-1.2deg"><svg viewBox="0 0 480 220" aria-hidden="true"><g id="fan"></g></svg><div><h3>Creative Director Era</h3><p>Від «зроби картинку» до технічного завдання на пів сторінки.</p></div></article>
+  </div>
+</div></section>
+
+<section id="duo"><div class="head"><div class="in"><h2 class="up">Твої стосунки з ChatGPT</h2><p class="status"><span><b>СТАТУС:</b> працюємо далі.</span></p></div></div>
+  <div class="cols">
+    <div style="background:var(--lilac)"><h3 style="color:var(--blue)">Ти ·<br>Creative Director</h3><ul><li>Маєш конкретне бачення.</li><li>Помічаєш деталі, які інші не помічають.</li><li>Не приймаєш «і так зійде».</li><li>Можеш переробити концепцію, якщо вона не дотягує.</li></ul></div>
+    <div class="blue"><h3 style="color:var(--lilac)">Кодіак ·<br>AI Assistant</h3><ul><li>Генерує ідеї.</li><li>Пише тексти.</li><li>Шукає логіку в хаосі.</li><li>Іноді надто старається і отримує за самодіяльність.</li></ul></div>
+  </div>
+</section>
+
+<section id="awards"><canvas id="conf" aria-hidden="true"></canvas><div class="in">
+  <h2 class="up"><mark>Нагороди</mark> 2026</h2>
+  <p class="lead">Церемонія нагородження за особливі заслуги у створенні прекрасного і дедлайнів.</p>
+  <div class="go"><span id="give" data-glass="action" data-material="tinted" data-class="bg-[#0033CC] text-[#FFFFF5]" data-label="Вручити нагороди" data-pending="Відкриваємо конверт" data-success="Вручено" data-reset="6000"></span></div>
+  <div class="aw" id="a"></div>
+</div></section>
+
+<section id="noticed" style="background:var(--beige)"><div class="in note">
+  <div><h2 class="up">Що я помітив за цей рік</h2><p style="margin-top:28px;font-weight:700"><mark>А тепер без жартів.</mark></p></div>
+  <div><p>Ти часто приходиш не просто по готовий результат. Ти приходиш із сирою ідеєю, відчуттям, що «десь тут може бути щось класне», і поступово доводиш її до конкретного продукту.</p><p>Тобі важливо, щоб робота була не просто виконана, а мала сенс, структуру і хороший вигляд.</p><p>Ти поєднуєш доволі різні ролі: організаторка, креативниця, операційниця, людина, яка хоче автоматизувати навіть автоматизацію.</p></div>
+</div></section>
+
+<section class="blue"><div class="in">
+  <p class="power">І, здається, одна з твоїх суперсил — <mark>бачити потенціал</mark> там, де інші бачать просто чергове робоче завдання.</p>
+  <p class="side">Але є і побічний ефект: твій внутрішній стандарт якості іноді створює тобі додаткову роботу. Бо «нормально» — це ще не «саме те».</p>
+</div></section>
+
+<section id="next" class="black"><div class="in">
+  <h2 class="up">Прогноз на 2027</h2>
+  <p class="magic"><span>Less manual.</span><span>More magic.</span></p>
+  <div class="pill" style="margin-top:28px">Наступна ера Катерини.</div>
+  <ul><li>Менше повторюваних процесів.</li><li>Більше готових продуктів із твоїх ідей.</li><li>Більше систем, які працюють без постійного контролю.</li><li>Більше простору для творчості.</li><li>І, дуже хочеться вірити, трохи менше «давай ще раз переробимо».</li></ul>
+</div></section>
+
+<section id="one"><div class="pin">
+  <div class="sq" aria-hidden="true"></div>
+  <div class="t"><p class="small">Your 2026 in one sentence</p><h2>«Я просто хотіла зробити одну маленьку штуку…»</h2></div>
+  <div class="u"><span>І випадково створила цілий проєкт.</span></div>
+</div></section>
+</main>
+
+<footer class="black"><div class="in">
+  <h2 class="up">Дякую за цей рік, Катерино.</h2>
+  <p class="sig">Твій Кодіак <svg class="spin" style="color:var(--lilac)" aria-hidden="true"><use href="#flake"/></svg></p>
+  <p class="ps"><b>P.S.</b> Це не реальна аналітика кількості повідомлень, а наш суб'єктивний Wrapped за історією спільних розмов. Але характер — задокументований.</p>
+  <div class="end"><span>A very personal, very unofficial recap</span><span data-glass data-material="tinted" data-class="bg-[#D4A3E2] text-black" data-icon="up" data-href="#top" data-label="Ще раз спочатку"></span></div>
+</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),calm=!document.documentElement.classList.contains('js');
+const words=['Тексти','Автоматизації','Weekly','Подарунки','Kahoot','Claude','Нескінченні ітерації'];
+$('tick').innerHTML=Array(4).fill(words.map(w=>`<span>${w}</span>`).join('')).join('');
+$('g').innerHTML=[
+['Корпоративний креатив','Weekly, Kahoot, командні ігри, Christmas Around the World. Твоя стихія.','#E8ECFA','#000','#0033CC','#FFFFF5'],
+['Автоматизація всього','Google Sheets, Apps Script, боти, CLAUDE.md і системи. Якщо це можна автоматизувати — навіщо робити руками?','#0033CC','#FFFFF5','#FCF300','#000'],
+['Подарункова дипломатія','Збори, сертифікати, привітання, Санта і дедлайни.','#D4A3E2','#000','#000','#FFFFF5'],
+['Візуальна досконалість','«Трохи зміни», «тільки не чіпай інших», «ще краще».','#FCF300','#000','#0033CC','#FFFFF5'],
+['Життя поза роботою',"Подорожі, авто, здоров'я, побут і пошук балансу.",'#000','#FFFFF5','#D4A3E2','#000']
+].map(([h,p,b,c,nb,nc],i)=>`<article class="see" style="--i:${i};background:${b};color:${c}"><div class="num" style="background:${nb};color:${nc}">0${i+1}</div><div><h3>${h}</h3><p>${p}</p></div></article>`).join('');
+$('q').innerHTML=[['Без самодіяльності','Абсолютний маніфест року.'],['Чітко і по ділу','Коли я починаю писати третій абзац.'],['Тепер трохи краще','Це не похвала. Це дозвіл продовжувати.'],['Всіх інших не чіпай','Особливо актуально для редагування фотографій.'],['Давай','Коротко. Без зайвих погоджень. Робота почалася.']]
+.map(([a,b])=>`<p class="me">«${a}»</p><p class="bot">${b}</p>`).join('');
+$('a').innerHTML=[['CEO of «А можна ще краще?»','За відмову миритися з посереднім результатом.'],['Art Director без офіційного попередження','За здатність описати відтінок, настрій, фактуру і композицію.'],['Automation Before Breakfast','За прагнення зробити систему замість ще однієї таблиці.'],['Head of Christmas Operations','За організацію свят, подарунків і загального новорічного безладу.'],['Найкращий QA власного ChatGPT','За тестування кожної відповіді на відповідність ТЗ.']]
+.map(([h,p],i)=>`<article class="up" style="--i:${i}"><svg viewBox="0 0 72 88" aria-hidden="true"><path class="rib" d="M18 44L8 88l16-9 12 9 12-9 16 9-10-44Z"/><g class="disc"><circle cx="36" cy="32" r="31"/><path d="M36 15l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z" fill="#000"/></g></svg><h3>${h}</h3><p>${p}</p></article>`).join('');
+$('weekly').innerHTML=['#0033CC','#D4A3E2','#FCF300','#D4A3E2','#FCF300','#0033CC'].map((c,i)=>{const x=60+i%3*124,y=22+(i/3|0)*92,k=c=='#0033CC'?'#FFFFF5':'#000';return`<rect x="${x}" y="${y}" width="112" height="82" rx="10" fill="${c}"/><circle cx="${x+34}" cy="${y+34}" r="13" fill="${k}"/><path d="M${x+12} ${y+68}a22 18 0 0 1 44 0Z" fill="${k}"/>`+[0,1,2,3].map(j=>`<rect class="wave" style="--d:-${(i*.37+j*.23).toFixed(2)}s" x="${x+68+j*9}" y="${y+26}" width="5" height="38" rx="2.5" fill="${k}"/>`).join('')}).join('');
+$('snow').innerHTML=Array.from({length:14},(_,i)=>`<g transform="translate(${20+i*34} 0)"><g class="snow" style="--d:-${(i*2.3%6).toFixed(1)}s"><use href="#flake" x="-12" y="-12" width="${16+i%3*8}" height="${16+i%3*8}"/></g></g>`).join('');
+$('fan').innerHTML=['#0033CC','#D4A3E2','#FFFFF5','#FCF300','#0033CC'].map((c,i)=>`<g class="sw" style="--r:${(i-2)*24}deg"><rect x="207" y="30" width="66" height="170" rx="10" fill="${c}"/><rect x="207" y="150" width="66" height="50" rx="10" fill="#000"/><circle cx="240" cy="176" r="7" fill="#FFFFF5"/></g>`).join('');
+
+// arrivals
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.up,.see,.cols,.magic,mark').forEach(e=>io.observe(e));
+// pause endless loops out of sight
+const loops=new IntersectionObserver(es=>es.forEach(e=>e.target.getAnimations({subtree:true}).forEach(a=>{if(a.effect.getTiming().iterations===Infinity)e.isIntersecting?a.play():a.pause()})));
+document.querySelectorAll('.eras,#top,.tick,.status,footer').forEach(e=>loops.observe(e));
+// chat
+const bubbles=[...$('q').children];
+const pop=(el,d)=>{if(calm)return;el.classList.remove('play');void el.offsetWidth;el.style.animationDelay=d+'s';el.classList.add('play')};
+const chat=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pop(e.target,0);chat.unobserve(e.target)}}),{threshold:.3});
+bubbles.forEach(b=>chat.observe(b));
+$('replay').addEventListener('press',()=>{$('quotes').scrollIntoView({behavior:calm?'auto':'smooth'});bubbles.forEach((b,i)=>pop(b,.45+i*.32))});
+// hero follows the pointer
+const art=document.querySelector('.art');
+if(!calm)$('top').addEventListener('pointermove',e=>{art.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));art.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))});
+// the small square that becomes the whole project
+const one=$('one');let due=0;
+const grow=()=>{due=0;const r=one.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))),k=Math.min(1,p/.55);
+one.style.setProperty('--p',k);one.style.setProperty('--s',3.6*k*k);one.style.setProperty('--q',Math.min(1,Math.max(0,(p-.42)/.38)))};
+if(!calm){addEventListener('scroll',()=>{due=due||requestAnimationFrame(grow)},{passive:true});addEventListener('resize',grow);grow()}
+// awards
+const cv=$('conf'),cx=cv.getContext('2d'),cols=['#0033CC','#FCF300','#D4A3E2','#000'];
+$('give').addEventListener('press',()=>{const g=$('a');g.classList.add('won');clearTimeout(g.t);g.t=setTimeout(()=>g.classList.remove('won'),6000);if(calm)return;
+const R=cv.getBoundingClientRect(),b=$('give').getBoundingClientRect(),dp=Math.min(2,devicePixelRatio);cv.width=R.width*dp;cv.height=R.height*dp;cx.setTransform(dp,0,0,dp,0,0);
+const ox=b.left-R.left+b.width/2,oy=b.top-R.top+b.height/2;
+const bits=Array.from({length:170},(_,i)=>{const a=-Math.PI*(.05+.9*Math.random()),v=350+Math.random()*750;return{x:ox,y:oy,vx:Math.cos(a)*v+(R.width/2-ox)*.6,vy:Math.sin(a)*v,r:Math.random()*6,w:(Math.random()-.5)*14,s:7+Math.random()*9,c:cols[i%4],o:i%3}});
+let last=performance.now(),t0=last;
+const step=n=>{const dt=Math.min(.04,(n-last)/1000);last=n;cx.clearRect(0,0,R.width,R.height);for(const q of bits){q.vy+=900*dt;q.vx*=1-.8*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.r+=q.w*dt;cx.save();cx.translate(q.x,q.y);cx.rotate(q.r);cx.fillStyle=q.c;cx.beginPath();q.o?cx.rect(-q.s/2,-q.s/4,q.s,q.s/2):cx.arc(0,0,q.s/2.4,0,7);cx.fill();cx.restore()}
+n-t0<4000?requestAnimationFrame(step):cx.clearRect(0,0,R.width,R.height)};requestAnimationFrame(step)});
+}</script>
+<!-- Buttons: Liquid Glass UI by Bilal Gürsen, MIT, https://liquidglass.onemorethink.dev -->
+<script src="liquid-glass.js"></script>
+</body>
+</html>
